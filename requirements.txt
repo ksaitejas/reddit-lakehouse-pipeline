@@ -1,0 +1,21 @@
+# Airflow with AWS provider for S3/MinIO
+apache-airflow[amazon]==2.9.1
+
+# PySpark for data transformations
+pyspark==3.5.0
+
+# Reddit API client
+praw==7.7.1
+
+# AWS SDK for MinIO interaction
+boto3==1.34.34
+
+# Delta Lake for PySpark
+delta-spark==3.2.0
+
+# Environment variables management
+python-dotenv==1.0.0
+
+# Data manipulation
+pandas==2.2.0
+pyarrow==15.0.0
