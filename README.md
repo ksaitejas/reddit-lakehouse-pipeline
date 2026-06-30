@@ -228,8 +228,7 @@ For production use with real Reddit data:
 - [ ] Data lineage tracking
 
 
-MIT License
 
 ---
 
-**Built with ❤️ using Apache Airflow, Spark, and Delta Lake**
+**Built using Apache Airflow, Spark, and Delta Lake**
