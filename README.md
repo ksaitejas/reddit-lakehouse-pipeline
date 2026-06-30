@@ -227,7 +227,6 @@ For production use with real Reddit data:
 - [ ] Email/Slack alerts
 - [ ] Data lineage tracking
 
-## 📝 License
 
 MIT License
 
